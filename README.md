@@ -1,5 +1,7 @@
 # Gametrak V1 String Controller Mount
 
+<img width="1298" height="903" alt="image" src="https://github.com/user-attachments/assets/91846e1c-9754-4cd3-8114-8819d6425ac2" />
+
 A 3D-printable mounting plate for two parts taken from a **Gametrak V1** controller: the **string pull mechanism** and the **string winder**. The plate also has mounts for a PCB.
 
 The part was originally designed in Tinkercad and rebuilt in **FreeCAD 1.1** as a fully parametric model, so it can be modified easily.
