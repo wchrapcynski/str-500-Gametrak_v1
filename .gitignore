@@ -1,0 +1,23 @@
+# FreeCAD backup files
+*.FCBak
+*.FCStd1
+*.FCStd.bak
+*.FCBak.*
+
+# FreeCAD temporary/lock files
+*.lock
+*.fcstd.lock
+
+# Slicer output (printer-specific, not source)
+*.gcode
+*.gcode.3mf
+*.bgcode
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
