@@ -1,8 +1,18 @@
 # Gametrak V1 String Controller Mount
 
-A 3D-printable mounting plate for two parts taken from a **Gametrak V1** controller: the **string pull mechanism** and the **string winder**. The plate also has mounts for a PCB.
+A 3D-printable mounting plate for using **Gametrak V1** hardware with **[STR-500 String Sampler](https://github.com/yannseznec/STR500-stringSampler)** by Yann Seznec, a granular string sampler built on the Daisy Seed.
+
+That project was designed around the **Gametrak V2**. This plate adapts it to the V1 by mounting two parts taken from a V1 controller: the **string pull mechanism** and the **string winder**. The plate also has mounts for a PCB.
+
+> **Note:** This plate does **not** fit inside the enclosure from the [STR-500](https://github.com/yannseznec/STR500-stringSampler). It's intended for use with that project, but you'll need your own way to house it.
 
 The part was originally designed in Tinkercad and rebuilt in **FreeCAD 1.1** as a fully parametric model, so it can be modified easily.
+
+## Status: work in progress
+
+- ✅ The Gametrak V1 string pull mech and string winder both mount and fit.
+- ⏳ Not yet tested in use.
+- ⏳ PCB mounting is provisional. A better way to mount the PCB still needs to be worked out, so expect the PCB mounts to change.
 
 ## Files
 
